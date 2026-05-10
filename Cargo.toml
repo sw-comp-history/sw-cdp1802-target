@@ -1,0 +1,11 @@
+[package]
+name = "sw-cdp1802-target"
+version = "0.1.0"
+edition = "2024"
+description = "RCA CDP1802 Target description: ABI, calling convention, register classes"
+license = "MIT"
+
+[dependencies]
+sw-isa-core = { path = "../../sw-langtools/sw-isa-core" }
+sw-target-core = { path = "../../sw-langtools/sw-target-core" }
+sw-cdp1802-isa = { path = "../sw-cdp1802-isa" }
